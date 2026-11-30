@@ -19,7 +19,8 @@
 <br>
 
 ## 使用示例
-[![Now Playing](https://wyytracker.posttruth4u.workers.dev/now-playing.svg?device=desktop-001)](https://maonie.nekoweb.org/)
+[![Now Playing](https://wyytracker.posttruth4u.workers.dev/now-playing.svg?device=desktop-001)](https://maonie.nekoweb.org/)  
+↑该卡片应该正在实时显示我网易云音乐的播放状况
 
 ## 写在前面
 属于是人生初次正式制作&发表软件 过程多少借用了vibe coding 若有bug/报错还请在github上发issue反馈  
