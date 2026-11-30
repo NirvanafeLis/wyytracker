@@ -18,6 +18,9 @@
 </p>
 <br>
 
+## 使用示例
+[![Now Playing](https://wyytracker.posttruth4u.workers.dev/now-playing.svg?device=desktop-001)](https://maonie.nekoweb.org/)
+
 ## 写在前面
 属于是人生初次正式制作&发表软件 过程多少借用了vibe coding 若有bug/报错还请在github上发issue反馈  
 该项目遵循MIT协议 若有二创/借用功能等需求请自行fork并更改 无需过问 只是请勿商用 感谢  
@@ -31,6 +34,7 @@
 - 可供直播时通过obs浏览器抓取相同状态的功能
 
 ## 更新期望
+- 写一个具体完备的配置教程（尽量早些搞完）
 - 更多的运营商支持！
 
 
