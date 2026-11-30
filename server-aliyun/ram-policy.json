@@ -1,0 +1,8 @@
+{
+  "Version": "1",
+  "Statement": [{
+    "Effect": "Allow",
+    "Action": ["oss:GetObject", "oss:PutObject"],
+    "Resource": ["acs:oss:*:*:YOUR_BUCKET_NAME/wyytracker/*"]
+  }]
+}

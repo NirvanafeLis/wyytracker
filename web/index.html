@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>正在播放</title><script src="theme.js"></script><link rel="stylesheet" href="style.css"></head>
+<body><div class="shell">
+<aside class="sidebar"></aside>
+<main class="main"><header class="page-header"><div><h1>正在播放</h1></div><button class="button primary" id="floating-toggle" title="显示悬浮歌词" aria-pressed="false">悬浮歌词</button></header>
+<section class="player-card" id="card"><div class="artwork"><div class="art-placeholder" aria-hidden="true">♫</div><img id="cover" alt="专辑封面" hidden></div><div class="song-info"><div class="status-row"><span class="play-status" id="status">等待播放</span><span class="source-label" id="mode"></span></div><h2 id="title">暂无播放</h2><div class="artist" id="artist"></div><div class="album" id="album"></div><div class="progress"><div class="bar" role="progressbar" aria-label="播放进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="fill" id="fill"></div></div><div class="times"><span id="pos">0:00</span><span id="dur">0:00</span></div></div></div></section>
+<section class="lyrics-card"><div class="section-heading"><h3>歌词</h3></div><div class="lyrics" id="lyrics"><div class="lyrics-empty">等待播放</div></div></section>
+<footer class="connection"><span class="live-dot" id="cloud-dot"></span><span id="cloud-text">本地模式</span><button class="text-button" id="cloud-retry" hidden>重新连接</button><a href="floating.html">歌词设置 ↗</a></footer><div class="toast" id="notice" role="status" hidden></div></main></div><script src="close-dialog.js"></script><script src="navigation.js"></script><script src="app.js"></script></body></html>

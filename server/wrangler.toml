@@ -1,0 +1,22 @@
+name = "wyytracker"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+[[durable_objects.bindings]]
+name = "PLAYBACK"
+class_name = "PlaybackState"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["PlaybackState"]
+
+[assets]
+directory = "../web"
+binding = "ASSETS"
+run_worker_first = true
+html_handling = "none"
+
+[vars]
+# 可选：留空则不校验（客户端只需填 worker_url）。
+# 若想加一层保护，填一个随机串，客户端 device_token 也填相同值。
+AUTH_TOKEN = ""
